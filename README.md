@@ -1,1 +1,3 @@
 # passgen
+
+simple diceware generator
